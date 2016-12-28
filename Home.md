@@ -23,3 +23,16 @@ If you do so and press "Execute Block" menu item then the statements of block wh
 
 The summary info about database and its schemas is accesible after pressing menu item "Database -> Database Info". There are clickable objects so you can navigate between object without any typing.
 
+<img src="images/screen_explorer.png" width="450"/>
+
+In order to get information about particular database object you can write its name in the editor and place the cursor on it. Then pick an "Object Info" menu item under "Database" menu or press a corresponding shortcut.
+
+<img src="images/screen_table_info.png" width="450"/>
+
+<img src="images/screen_function_info.png" width="450"/>
+
+In case there were no object under cursor the database summary will be displayed.
+
+In order to list all objects of particular schema you can type the schema name with dot in the end and press "Object Info" shourtcut. Like `myschema.`
+
+<img src="images/screen_schema.png" width="450"/>
