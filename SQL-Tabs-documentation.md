@@ -37,19 +37,19 @@ If you do so and press `Execute Block` menu item then the statements of block wh
 
 The summary info about database and its schemas is accesible after pressing menu item `Database -> Database Info`. There are clickable objects so you can navigate between object without any typing.
 
-[[images/screen_explorer.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_explorer.png" width="450">
 
 In order to get information about particular database object you can write its name in the editor and place the cursor on it. Then pick an `Object Info` menu item under `Database` menu or press a corresponding shortcut.
 
-[[images/screen_table_info.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_table_info.png" width="450">
 
-[[images/screen_function_info.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_function_info.png" width="450">
 
 In case there were no object under cursor the database summary will be displayed.
 
 In order to list all objects of particular schema you can type the schema name with dot in the end and press `Object Info` shourtcut. Like `myschema.`
 
-[[images/screen_schema.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_schema.png" width="450">
 
 # Charts
 
@@ -96,7 +96,7 @@ ORDER BY 2 DESC
 LIMIT 10
 ```
 
-[[images/lines.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/lines.png" width="450">
 
 By default a record number is used for axis X of column oriented charts. In order to set a column as an axis X use the following expression: `chart <type> x=<N>` 
 Where N is the number of column in the resultset.
@@ -108,7 +108,7 @@ select random() as value,
 from generate_series(1, 10) n
 ```
 
-[[images/bar_with_alt_x.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/bar_with_alt_x.png" width="450">
 
 # Connecting via SSH
 
@@ -182,7 +182,7 @@ For more information visit [www.sqltabs.com](http://www.sqltabs.com/)
 **/
 ```
 
-[[images/markdown_output.png]]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/markdown_output.png" width="450">
 
 # Share
 
