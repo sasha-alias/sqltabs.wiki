@@ -1,4 +1,4 @@
-[SQL Tabs](www.sqltabs.com)
+[SQL Tabs](http://www.sqltabs.com)
 
 Table of Contents
 =================
