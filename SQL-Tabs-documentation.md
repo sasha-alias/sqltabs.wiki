@@ -1,4 +1,4 @@
-SQL Tabs Documentation
+[SQL Tabs](www.sqltabs.com)
 
 Table of Contents
 =================
