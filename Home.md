@@ -1,5 +1,19 @@
 SQL Tabs Documentation
 
+Table of Contents
+=================
+
+   * [Table of Contents](#table-of-contents)
+   * [Running SQL](#running-sql)
+   * [Info about database objects](#info-about-database-objects)
+   * [Charts](#charts)
+      * [Chart Examples](#chart-examples)
+   * [Connecting via SSH](#connecting-via-ssh)
+   * [CSV and hidden blocks](#csv-and-hidden-blocks)
+   * [Markdown](#markdown)
+   * [Share](#share)
+   * [Export Results to CSV and JSON](#export-results-to-csv-and-json)
+
 # Running SQL
 SQL Tabs can run single SQL statements as well as scripts. When you choose in menu `Run Query` the whole content of editor area is sent to Postgresql server as a single script. In case there were multiple statements the result area will display query result for each of them the similar way psql does that.
 
@@ -15,7 +29,7 @@ SELECT 2;
 --- one more block
 
 SELECT 3;
-```             
+```
 If you do so and press `Execute Block` menu item then the statements of block where cursor is placed will be run.
 
 
@@ -44,7 +58,7 @@ In order to visualize query result you need to prepend query with special block 
 ```
 --- chart <chart_type>
 ```
-             
+
 and press `Execute Block`. See examples below.
 
 At the moment the following chart types supported:
@@ -96,6 +110,31 @@ from generate_series(1, 10) n
 
 [[images/bar_with_alt_x.png]]
 
+# Connecting via SSH
+
+It is possible to connect to the database via SSH. For that you need to use a special connection string syntax:
+
+```
+ssh://user@host:port | postgres://user@host:port/dbname
+```
+
+In that case connection string is devided into two parts by a pipe sign `|`.
+The first part of the connection string contains the options for connecting to the host via ssh.
+The second part contains options for connecting to the database as you would be connecting being on the remote host.
+
+```
+ssh://osuser@remote_host | postgres://dbuser@localhost/dbname
+```
+
+An ssh password authentication is not supported,
+so in order to get authenticated on remote host you need to have configured key-based aithentication.
+It is possible to use an alternative ssh private key rather than default `id_rsa`. 
+Here is an example of connecting to a local vagrant box via ssh:
+
+```
+ssh://vagrant@localhost:2222/?identity_file=~/myproject/.vagrant/machines/myhost/virtualbox/private_key | postgres://postgres@localhost:5432
+```
+
 # CSV and hidden blocks
 
 It's possible to change the display of dataset from tabular way to CSV just by adding an annotation in front of a query:
@@ -104,7 +143,7 @@ It's possible to change the display of dataset from tabular way to CSV just by a
 --- csv
 select * from pg_class
 ```
-                
+
 If you want to hide a part of output of a SQL script just create a hidden SQL block with the corresponding annotation:
 
 ``` sql
@@ -150,3 +189,8 @@ For more information visit [www.sqltabs.com](http://www.sqltabs.com/)
 In order to share the output with anybody press a "Share" button placed in the top right corner of output area. After pressing it SQL Tabs will publish your document on the publicly available web site and display the URL.
 
 Here is an example of shared document: http://www.sqltabs.com/api/1.0/docs/7cc003a1fc830d8fdc58b4b2ac509517
+
+# Export Results to CSV and JSON
+
+In order to export currently selected datasets into CSV or JSON files press menu item `File -> Export to JSON` or `File -> Export to CSV`
+
