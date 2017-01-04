@@ -1,0 +1,82 @@
+###  SQL Tabs v0.14.1 [December 29, 2016]
+
+ - Hotfix release fixing password dialog.
+
+### h1 SQL Tabs v0.14 [December 28, 2016]
+
+  - Connection via SSH
+  - Export to CSV and JSON files
+  - Selection of result area on CMD+A / CTRL+A
+
+### SQL Tabs v0.13 [June 16, 2016]
+
+  - Echo query option
+  - Editor update. Better Vim bindings
+  - COPY TO STDOUT support
+  - Remove connection string from the list
+  - Basic Cassandra support
+
+### SQL Tabs v0.12 [December 23, 2015]
+
+  - Autocomplection navigation with arrows
+  - Floating columns headings when scrolling
+  - Asyncronous autocompletion update (shouldn't periodically get frozen anymore)
+  - Several fixes regarding connection problems
+
+### SQL Tabs v0.11 [October 26, 2015]
+
+  - Performance optimization
+  - CSV and hidden annotations
+  - Sharing dialog for alternative sharing server
+  - Sequences info, Tablespaces list, Event Triggers list
+  - Transactions support
+
+### SQL Tabs v0.10 [October 8, 2015]
+
+  - Autocompletion
+
+### SQL Tabs v0.9 [September 29, 2015]
+
+  - Project explorer
+
+### SQL Tabs v0.8 [September 21, 2015]
+
+  - Search in the queries history
+  - Connection strings aliases
+  - Switch to vertically splitted tab view
+  - Improved navigation in schema browser
+
+### SQL Tabs v0.7 [September 9, 2015]
+
+  - Schema browser
+  - Check for upgrade
+
+### SQL Tabs v0.6 [August 26, 2015]
+
+  - Changeable Axis X column
+  - Timeseries charts
+
+### SQL Tabs v0.5 [August 6, 2015]
+
+  - Markdown rendering
+  - Run all blocks
+  - Share output on the web
+
+### SQL Tabs v0.4 [July 2, 2015]
+
+  - History of executed queries
+
+### SQL Tabs v0.3 [June 29, 2015]
+
+  - Info about table under cursor
+
+### SQL Tabs v0.2 [June 18, 2015]
+
+  - Changeable font size
+  - Text search in editor
+  - Display server notices (RAISE NOTICE/WARNING)
+  - About window
+
+### SQL Tabs v0.1 [June 10, 2015]
+
+  - First public version with basic functionality
