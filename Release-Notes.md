@@ -1,3 +1,8 @@
+### SQL Tabs v0.14.4 [January 16, 2016]
+
+ - Bugfix: output of EXPLAIN queries
+ - Bugfix: password prompt for non MD5 auth methods 
+
 ###  SQL Tabs v0.14.1 [December 29, 2016]
 
  - Hotfix release fixing password dialog.
