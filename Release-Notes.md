@@ -1,13 +1,24 @@
-### SQL Tabs v0.14.4 [January 16, 2016]
+### SQL Tabs v0.15.0 [February 10, 2017]
+
+ - Crosstable annotation
+ - Amazon Redshift support
+ - MySQL connector
+ - MS SQL connector
+ - Display non prinable characters in results
+ - Sql files assosiated with SQL Tabs application on Mac
+ - Open multiple files at once
+ - Editor update
+
+### SQL Tabs v0.14.4 [January 16, 2017]
 
  - Bugfix: output of EXPLAIN queries
  - Bugfix: password prompt for non MD5 auth methods 
 
-###  SQL Tabs v0.14.1 [December 29, 2016]
+### SQL Tabs v0.14.1 [December 29, 2016]
 
  - Hotfix release fixing password dialog.
 
-### h1 SQL Tabs v0.14 [December 28, 2016]
+### SQL Tabs v0.14 [December 28, 2016]
 
   - Connection via SSH
   - Export to CSV and JSON files

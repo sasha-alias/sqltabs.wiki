@@ -4,15 +4,75 @@ Table of Contents
 =================
 
    * [Table of Contents](#table-of-contents)
+   * [Connecting to database](#connecting-to-database)
+   * [Connecting via SSH](#connecting-via-ssh)
+   * [Connections aliases](#connections-aliases)
    * [Running SQL](#running-sql)
    * [Info about database objects](#info-about-database-objects)
    * [Charts](#charts)
       * [Chart Examples](#chart-examples)
-   * [Connecting via SSH](#connecting-via-ssh)
    * [CSV and hidden blocks](#csv-and-hidden-blocks)
+   * [Crosstable](#crosstable)
    * [Markdown](#markdown)
    * [Share](#share)
    * [Export Results to CSV and JSON](#export-results-to-csv-and-json)
+
+# Connecting to database
+
+In order to connect to a database you need to enter connection sting in URL format:
+
+```
+protocol://user:password@hostname:port/dbname?options
+```
+
+Depending on the database vendor the protocol value should be the following:
+
+    - Postgresql - `postgres`
+    - MySQL / MariaDB - `mysql`
+    - MS SQL - `mssql`
+    - Amazon Redshift - `redshift`
+
+It's not recommended to enter a password in connection string. If you omit a password it will be prompted after you press `Enter`.
+In this case a password will be remembered for a current session only.
+
+Connection options are different for different database vendors and depend on drivers and implementation.
+
+# Connecting via SSH
+
+It is possible to connect to the database via SSH. For that you need to use a special connection string syntax:
+
+```
+ssh://user@host:port | protocol://user@host:port/dbname
+```
+
+In that case connection string is divided into two parts by a pipe sign `|`.
+The first part of the connection string contains the options for connecting to the host via ssh.
+The second part contains options for connecting to the database as you would be connecting being on the remote host.
+
+```
+ssh://osuser@remote_host | postgres://dbuser@localhost/dbname
+```
+
+An ssh password authentication is not supported,
+so in order to get authenticated on remote host you need to have configured key-based authentication.
+It is possible to use an alternative ssh private key rather than default `id_rsa`.
+Here is an example of connecting to a local vagrant box via ssh:
+
+```
+ssh://vagrant@localhost:2222/?identity_file=~/myproject/.vagrant/machines/myhost/virtualbox/private_key | postgres://postgres@localhost:5432
+```
+
+# Connections aliases
+
+When you have multiple connection stings in your dropdown list it's often not convenient to distinguish them visually.
+For better identification you can mark connection strings with aliases. This way they are better recognizable in the list.
+In order to set an alias for a connection string just add to the end of the string 3 dashes and alias:
+
+```
+postgres://user@/dbname --- My Local DB
+```
+
+
 
 # Running SQL
 SQL Tabs can run single SQL statements as well as scripts. When you choose in menu `Run Query` the whole content of editor area is sent to Postgresql server as a single script. In case there were multiple statements the result area will display query result for each of them the similar way psql does that.
@@ -35,7 +95,7 @@ If you do so and press `Execute Block` menu item then the statements of block wh
 
 # Info about database objects
 
-The summary info about database and its schemas is accesible after pressing menu item `Database -> Database Info`. There are clickable objects so you can navigate between object without any typing.
+The summary info about database and its schemas is accessible after pressing menu item `Database -> Database Info`. There are clickable objects so you can navigate between object without any typing.
 
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_explorer.png" width="450">
 
@@ -47,7 +107,7 @@ In order to get information about particular database object you can write its n
 
 In case there were no object under cursor the database summary will be displayed.
 
-In order to list all objects of particular schema you can type the schema name with dot in the end and press `Object Info` shourtcut. Like `myschema.`
+In order to list all objects of particular schema you can type the schema name with dot in the end and press `Object Info` shortcut. Like `myschema.`
 
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_schema.png" width="450">
 
@@ -110,31 +170,6 @@ from generate_series(1, 10) n
 
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/bar_with_alt_x.png" width="450">
 
-# Connecting via SSH
-
-It is possible to connect to the database via SSH. For that you need to use a special connection string syntax:
-
-```
-ssh://user@host:port | postgres://user@host:port/dbname
-```
-
-In that case connection string is devided into two parts by a pipe sign `|`.
-The first part of the connection string contains the options for connecting to the host via ssh.
-The second part contains options for connecting to the database as you would be connecting being on the remote host.
-
-```
-ssh://osuser@remote_host | postgres://dbuser@localhost/dbname
-```
-
-An ssh password authentication is not supported,
-so in order to get authenticated on remote host you need to have configured key-based aithentication.
-It is possible to use an alternative ssh private key rather than default `id_rsa`. 
-Here is an example of connecting to a local vagrant box via ssh:
-
-```
-ssh://vagrant@localhost:2222/?identity_file=~/myproject/.vagrant/machines/myhost/virtualbox/private_key | postgres://postgres@localhost:5432
-```
-
 # CSV and hidden blocks
 
 It's possible to change the display of dataset from tabular way to CSV just by adding an annotation in front of a query:
@@ -158,6 +193,50 @@ select now();
 set DateStyle = 'default';
 ```
 
+# Crosstable
+
+Crosstable annotation displays the result set as a pivot table. Currently supported only 3 columns resultsets.
+The first column is taken as a vertical axis, the second column is taken as a horizontal axis and the third column is a cross value.
+
+For example let's take a dataset with three columns:
+
+```sql
+--- table
+select * from departments
+(15 rows)
+
+#	department	month	employees
+
+1	Department A	Jan	10
+2	Department A	Feb	12
+3	Department A	Mar	12
+4	Department A	Apr	11
+5	Department A	May	11
+6	Department B	Jan	20
+7	Department B	Feb	22
+8	Department B	Mar	25
+9	Department B	Apr	26
+10	Department B	May	26
+11	Department C	Jan	33
+12	Department C	Feb	33
+13	Department C	Mar	33
+14	Department C	Apr	33
+15	Department C	May	33
+```
+
+This is how it looks like as a crosstable:
+
+```sql
+--- crosstable
+select * from departments
+
+                Jan	Feb	Mar	Apr	May
+Department A	10	12	12	11	11
+Department B	20	22	25	26	26
+Department C	33	33	33	33	33
+
+```
+
 # Markdown
 
 SQL Tabs can add to the output an arbitrary formatted content. Thus you can add any comments, titles, links and images. For these purposes in the beginning or in the end of each sql block you can add a special comments embraced into `/** **/`. The inside content of such comments should follow a Markdown syntax.
@@ -167,17 +246,17 @@ In order to render a markdown content execute your SQL via "Execute Block" or "E
 Example:
 
 ``` sql
-/** 
-## Top 10 relations 
+/**
+## Top 10 relations
 **/
-SELECT 
+SELECT
     relname,
     pg_total_relation_size(oid)
 FROM pg_class
 ORDER BY 2 DESC
 LIMIT 10
 
-/** 
+/**
 For more information visit [www.sqltabs.com](http://www.sqltabs.com/)
 **/
 ```
