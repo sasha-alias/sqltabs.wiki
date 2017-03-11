@@ -1,1 +1,2 @@
-Welcome to the sqltabs wiki!
+- [Documentation](https://github.com/sasha-alias/sqltabs/wiki/SQL-Tabs-documentation)
+- [Release Notes](https://github.com/sasha-alias/sqltabs/wiki/Release-Notes)
