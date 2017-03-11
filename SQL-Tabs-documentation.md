@@ -27,11 +27,11 @@ protocol://user:password@hostname:port/dbname?options
 
 Depending on the database vendor the protocol value should be the following:
 
-    - Postgresql - `postgres`
-    - MySQL / MariaDB - `mysql`
-    - MS SQL - `mssql`
-    - Amazon Redshift - `redshift`
-    - AlaSQL - `alasql`
+- Postgresql - `postgres`
+- MySQL / MariaDB - `mysql`
+- MS SQL - `mssql`
+- Amazon Redshift - `redshift`
+- AlaSQL - `alasql`
 
 It's not recommended to enter a password in connection string. If you omit a password it will be prompted after you press `Enter`.
 In this case a password will be remembered for a current session only.
