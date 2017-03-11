@@ -9,6 +9,7 @@ Table of Contents
    * [Connections aliases](#connections-aliases)
    * [Running SQL](#running-sql)
    * [Info about database objects](#info-about-database-objects)
+   * [Tables](#tables)
    * [Charts](#charts)
       * [Chart Examples](#chart-examples)
    * [CSV and hidden blocks](#csv-and-hidden-blocks)
@@ -126,8 +127,7 @@ This is basically a column whith numeric values `-1`, `0`, `1`, `null`. Dependin
 - `null` - no highlighting
 
 A highlighting column itself excluded from rendering.
-Take a look at [example](http://www.sqltabs.com/api/1.0/docs/c7c2c5cbb6a4e4eca37ba68313518947?echo=true).
-This is the list of relations of Postgres database where indexes highlighted with blue color, tables with green and views with red.
+Take a look at [example](http://www.sqltabs.com/api/1.0/docs/4c91843bad361704a4327371ecc63296?echo=true).
 
 # Charts
 
