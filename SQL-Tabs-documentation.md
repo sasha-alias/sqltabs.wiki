@@ -31,11 +31,14 @@ Depending on the database vendor the protocol value should be the following:
     - MySQL / MariaDB - `mysql`
     - MS SQL - `mssql`
     - Amazon Redshift - `redshift`
+    - AlaSQL - `alasql`
 
 It's not recommended to enter a password in connection string. If you omit a password it will be prompted after you press `Enter`.
 In this case a password will be remembered for a current session only.
 
 Connection options are different for different database vendors and depend on drivers and implementation.
+
+To connect to AlaSQL (built-in inmemory database) you can type `alasql://` as a connection string or leave it empty.
 
 # Connecting via SSH
 
@@ -111,12 +114,27 @@ In order to list all objects of particular schema you can type the schema name w
 
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/screen_schema.png" width="450">
 
+# Tables
+
+Table is a default renderer for SQL blocks. You can define it explicitly by `--- table` tag or omit it.
+Table renderer accepts an option `hlr=<N>` where `N` is the number of column which contains row highlighting values. 
+This is basically a column whith numeric values `-1`, `0`, `1`, `null`. Depending on the value row will be highlighted with a certain color:
+
+- `-1` - red
+- `0` - green
+- `1` - blue
+- `null` - no highlighting
+
+A highlighting column itself excluded from rendering.
+Take a look at [example](http://www.sqltabs.com/api/1.0/docs/c7c2c5cbb6a4e4eca37ba68313518947?echo=true).
+This is the list of relations of Postgres database where indexes highlighted with blue color, tables with green and views with red.
+
 # Charts
 
 In order to visualize query result you need to prepend query with special block annotation:
 
 ```
---- chart <chart_type>
+--- chart <chart_type> [pivot]
 ```
 
 and press `Execute Block`. See examples below.
@@ -141,6 +159,8 @@ Column charts:
 Row charts are the ones where first column of resultset represents a title of the value to be displayed and further columns the numeric values themselves.
 
 Column charts take a column name as a title and rows as a values to be displayed.
+Column charts can accept a `pivot` parameter which means that a dataset should be transformed to a crosstable.
+In this case a first column is taken as axis X and the rest of crosstable columns are taken as categories.
 
 ## Chart Examples
 

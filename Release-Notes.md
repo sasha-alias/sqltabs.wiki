@@ -1,3 +1,12 @@
+### SQL Tabs v0.16.0 [March 11, 2017]
+
+- `pivot` parameter for column oriented charts
+- `crosstable` fix for sparse datasets
+- autocompletion on/off options
+- `hlr` parameter for highlighting table records
+- field values starting with `http://` and `https://` rendered as clickable links
+- [AlaSQL](https://github.com/agershun/alasql) is built-in database
+
 ### SQL Tabs v0.15.0 [February 10, 2017]
 
  - Crosstable annotation
