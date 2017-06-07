@@ -127,7 +127,7 @@ This is basically a column whith numeric values `-1`, `0`, `1`, `null`. Dependin
 - `null` - no highlighting
 
 A highlighting column itself excluded from rendering.
-Take a look at [example](http://www.sqltabs.com/api/1.0/docs/4c91843bad361704a4327371ecc63296?echo=true).
+Take a look at [example](http://www.sqltabs.com/api/1.0/docs/1c276cdfdcaee844973ccf4d3df4814d?echo=true).
 
 # Charts
 

@@ -1,3 +1,20 @@
+### SQL Tabs v0.18.0 [June 4, 2017]
+
+- Explain plan visualisation for Postgres
+- Sorting columns by click on header
+- Show columns datatypes by click on '#' header
+- Force reconnect on connection string input
+- Secure sharing on https://share.sqltabs.com
+
+### SQL Tabs v0.17.0 [April 30, 2017]
+
+- Auto format SQL
+- Settings tab
+- Filter schemas list option
+- Open postgres:// links in OSX
+- Bubble chart tag --- chart bubble
+- Coloured connections
+
 ### SQL Tabs v0.16.0 [March 11, 2017]
 
 - `pivot` parameter for column oriented charts
