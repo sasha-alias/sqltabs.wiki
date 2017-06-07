@@ -77,5 +77,5 @@ I hope `SQL Tabs` will help you to understand your queries plans better.
 
 If you like it please give `SQL Tabs` a star on [github](https://github.com/sasha-alias/sqltabs).
 
-If you have improvement request or bug report please file it [here](https://github.com/sasha-alias/sqltabs/issues).
+In case you have improvement request or bug report please file it [here](https://github.com/sasha-alias/sqltabs/issues).
 
