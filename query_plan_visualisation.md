@@ -31,10 +31,11 @@ For plain `EXPLAIN` query a weight is taken form `cost` field and for `EXPLAIN A
 The weight is calculated as a percentage of total cost/time.
 Both weights are displayed as background colors for the plan records:
 
-!(image)[]
+
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/text_plan.png" width="450">
+
 
 The dull red color is for inclusive `cost/time` and the bright red is for exclusive one.
-
 
 So this way you can visually recognize the heaviest parts of the query from the first glance
  and at the same time see the text representation of query plan you probably already get used to.
@@ -49,7 +50,7 @@ So SQL Tabs makes parent records collapsible on arrow icon click.
 And for even better understanding of a tree structure it's possible to switch to a graphical tree view:
 
 
-!(image)[]
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/tree_plan.png" width="450">
 
 
 You can notice that on the tree diagram some nodes are bigger than others.
