@@ -53,14 +53,14 @@ And for even better understanding of a tree structure it's possible to switch to
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/tree_plan.png" width="650">
 
 
-You can notice that on the tree diagram some nodes are bigger than others.
+You may notice some nodes on the tree diagram are bigger than others.
 The radius of a node also depends on the exclusive cost/time weight.
 So it should be easier to detect the most expensive parts of queries on the diagramm as well.
 There are actually two types of trees with a bit different nodes arrangement.
 You can try and figure out which one is better for you.
 
 
-There are few more features SQL Tabs provides you while working with queries plans.
+There are few more features `SQL Tabs` provides you while working with queries plans.
 
 
 It's not always the case you have an access to a database to execute the query.
@@ -75,7 +75,7 @@ Here is an [example](https://share.sqltabs.com/api/1.0/docs/5e7a3c086d71483611c5
 
 I hope `SQL Tabs` will help you to understand your queries plans better.
 
-If you like it please give us a start on [github](https://github.com/sasha-alias/sqltabs).
+If you like it please give `SQL Tabs` a star on [github](https://github.com/sasha-alias/sqltabs).
 
 If you have improvement request or bug report please file it [here](https://github.com/sasha-alias/sqltabs/issues).
 
