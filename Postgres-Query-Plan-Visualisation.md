@@ -32,7 +32,7 @@ The weight is calculated as a percentage of total cost/time.
 Both weights are displayed as background colors for the plan records:
 
 
-<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/text_plan.png" width="450">
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/text_plan.png" width="650">
 
 
 The dull red color is for inclusive `cost/time` and the bright red is for exclusive one.
@@ -50,7 +50,7 @@ So SQL Tabs makes parent records collapsible on arrow icon click.
 And for even better understanding of a tree structure it's possible to switch to a graphical tree view:
 
 
-<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/tree_plan.png" width="450">
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/query_plan/tree_plan.png" width="650">
 
 
 You can notice that on the tree diagram some nodes are bigger than others.
