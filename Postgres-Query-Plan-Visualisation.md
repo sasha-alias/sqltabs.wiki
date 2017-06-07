@@ -1,4 +1,4 @@
-One day I accidentally discovered that Postgresql returns a command status `EXPLAIN` for queries starting with `EXPLAIN` and `EXPLAIN ANALYZE`. This basically makes possible reliably distinguish EXPLAIN queries from all other type of queries. Why not to interpret the EXPLAIN resultset a bit differently then?
+One day I accidentally discovered that Postgresql returns a command status `EXPLAIN` for queries starting with `EXPLAIN` and `EXPLAIN ANALYZE`. This basically makes possible reliably distinguish EXPLAIN queries from all other types of queries. Why not to interpret the EXPLAIN resultset a bit differently then?
 
 Normally Postgres returns a single column dataset where each record represents some kind of step or details about query execution plan.
 Records there formatted a special way so they form a tree with a single root and many branches and leafs.
