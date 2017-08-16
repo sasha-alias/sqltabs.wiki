@@ -176,7 +176,7 @@ ORDER BY 2 DESC
 LIMIT 10
 ```
 
-<img src="https://github.com/sasha-alias/sqltabs/wiki/images/lines.png" width="450">
+<img src="https://github.com/sasha-alias/sqltabs/wiki/images/donut.png" width="450">
 
 By default a record number is used for axis X of column oriented charts. In order to set a column as an axis X use the following expression: `chart <type> x=<N>` 
 Where N is the number of column in the resultset.
