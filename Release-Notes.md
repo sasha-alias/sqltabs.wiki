@@ -1,3 +1,13 @@
+### SQL Tabs v1.0.0 [April 6, 2019]
+
+- Google Firestore support
+- Built-in save password dialog
+- MSSQL connection options
+- MSSQL native driver
+- PG foreign keys support
+- JSON fields formatting
+- Different UI/UX improvements
+
 ### SQL Tabs v0.18.0 [June 4, 2017]
 
 - Explain plan visualisation for Postgres
