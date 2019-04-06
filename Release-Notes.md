@@ -5,6 +5,7 @@
 - MSSQL connection options
 - MSSQL native driver
 - PG foreign keys support
+- PG view data link in table description
 - JSON fields formatting
 - Different UI/UX improvements
 
