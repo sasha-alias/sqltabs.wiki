@@ -32,10 +32,10 @@ Depending on the database vendor the protocol value should be the following:
 - MySQL / MariaDB - `mysql`
 - MS SQL - `mssql`
 - Amazon Redshift - `redshift`
+- Google Firebase - `https`
 - AlaSQL - `alasql`
 
 It's not recommended to enter a password in connection string. If you omit a password it will be prompted after you press `Enter`.
-In this case a password will be remembered for a current session only.
 
 Connection options are different for different database vendors and depend on drivers and implementation.
 
