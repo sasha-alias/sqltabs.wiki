@@ -64,3 +64,6 @@ collection("cities")
 ```
 
 <img src="https://github.com/sasha-alias/sqltabs/wiki/images/firebase_select_2.png" width="600">
+
+
+If you found a bug or have an idea for improvement, please don't hesitate to file an issue at [github](https://github.com/sasha-alias/sqltabs/issues)
